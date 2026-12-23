@@ -4,36 +4,16 @@ A student design concept. Joy plans and books a multi-day family trip through co
 
 It is not connected to MakeMyTrip. Prices, flights, reviews and availability are made up, and nothing is really booked or paid.
 
-## Publish it on GitHub Pages
+## Put it online
 
-1. On github.com, create a new **public** repository called `joy-trip-planner`. Leave it empty: no README, no licence.
-2. Open Terminal in this folder and run these one at a time. Replace `YOUR-USERNAME` with your GitHub username.
+GitHub's website takes up to 100 files at a time, so upload in two rounds with **Add file > Upload files**:
 
-```bash
-git init
-git add .
-git commit -m "Joy, an AI trip planner"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/joy-trip-planner.git
-git push -u origin main
-```
+1. Drag in the folder `photos-1`, then **Commit changes**.
+2. Drag in the folder `photos-2` together with `index.html`, `vercel.json` and `README.md`, then **Commit changes**.
 
-If Git asks for a password, use a GitHub personal access token, not your account password.
+Keep the folder names as they are. `index.html` must be on the first level of the repository.
 
-3. In the repository, open **Settings > Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then **main** and **/ (root)**, and press **Save**.
-4. After a few minutes the site is at:
-
-```
-https://YOUR-USERNAME.github.io/joy-trip-planner/
-```
-
-### Update it later
-
-```bash
-git add .
-git commit -m "Update"
-git push
-```
+If the repository is connected to Vercel, the site updates by itself after each commit.
 
 ## Run it on your computer
 
@@ -46,21 +26,15 @@ Then open http://localhost:8000. Press Control + C to stop.
 ## Good to know
 
 - Voice works best in Chrome. The browser asks for the microphone once; hosted pages remember the answer.
-- An internet connection is needed for the fonts and many of the photos.
+- Photos and clips are all in this repository. Only the fonts come from Google Fonts.
 
 ## What is inside
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The whole site. This and `trip-media` are all that hosting needs |
-| `trip-media/` | Photos, videos, logo and the globe |
-| `source/` | The parts `index.html` is built from |
-
-To rebuild `index.html` after changing anything in `source/`:
-
-```bash
-python3 source/build.py
-```
+| `index.html` | The whole site |
+| `photos-1/`, `photos-2/` | Photos, movie clips and the globe |
+| `vercel.json` | Lets browsers keep the photos, so later visits are fast |
 
 ## Credits
 
